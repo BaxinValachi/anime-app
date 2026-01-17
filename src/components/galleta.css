@@ -1,0 +1,31 @@
+.contador-galletas {
+  position: relative;
+  width: 74px;
+  height: 74px;
+  border: none;
+  border-radius: 100%;
+  background-color: sandybrown;
+  padding: 14px;
+
+  align-content: center;
+  cursor: pointer;
+
+  border: 6px solid black;
+}
+
+.contador-galletas > span {
+  font-size: 32px;
+  color: white;
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: bold;
+}
+
+.chispa {
+  width: 12px;
+  height: 12px;
+  background-color: saddlebrown;
+  position: absolute;
+  border-radius: 100%;
+  top: 0;
+  left: 0;
+}
