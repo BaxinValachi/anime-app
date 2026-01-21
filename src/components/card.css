@@ -1,19 +1,17 @@
 .card-container {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  display: flex;
   gap: 20px;
-  margin: 20px;
-  justify-content: center;
-  align-items: center;
+  overflow-x: auto;
+  flex-wrap: nowrap;
 }
 
 .card {
   position: relative;
-  width: 160px;
-  height: 200px;
+  width: 150px;
+  height: 280px;
   background-color: #f2f2f2;
   border-radius: 10px;
-  display: grid;
+  flex: 0 0 190px;
   align-items: center;
   justify-content: center;
   overflow: hidden;
@@ -55,13 +53,14 @@
 
 .card__title {
   margin: 0;
-  font-size: 24px;
+  font-size: 20px;
   color: #333;
   font-weight: 700;
 }
 
 .card:hover svg {
   scale: 0;
+  display: none;
 }
 
 .card__description {
@@ -69,4 +68,33 @@
   font-size: 14px;
   color: #777;
   line-height: 1.4;
+}
+
+.btn-left,
+.btn-right {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  background: black;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.btn-left {
+  left: 5px;
+}
+
+.btn-right {
+  right: 5px;
+}
+
+.card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
 }
